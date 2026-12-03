@@ -47,6 +47,23 @@ seth-research-lab/
 - The Phase 4 verdict is "D-adjacent, single worked example, second party unexamined".
 - No forced winner, no invented mechanisms, no numerical weights without evidence.
 
+## The comparative thread (AOR)
+
+Alongside the Seth investigation the site publishes a separate research thread whose
+question is *whether reality is a hierarchy of interacting systems and how levels relate*.
+It is published here only because it shares an evidence discipline; **nothing in it
+supports any Seth mechanism.**
+
+- Identifiers begin `aor-` and never collide with Seth claim ids.
+- Locators are a **collection plus chunk index**, or an explicit "no corpus locator" —
+  never a Seth character offset. See `research/SOURCE-LOCATORS.md`.
+- Reading: `research/aor-01-architecture-of-reality.md`. Index entry: `research/INDEX.md`.
+- Adding a phase: append entries under the next free `aor-` id, add a `corrections` entry
+  instead of editing a published claim, validate that the JSON parses and that every
+  existing claim id and offset is unchanged, then publish a small reviewed change.
+- `tools/build_aor_update.py` regenerates the comparative entries from the note. It is
+  idempotent: running it twice replaces the appended entries rather than duplicating them.
+
 ## Deployment
 
 Static site served by GitHub Pages from the repository root. No secrets, no private workspace paths, no credentials are present or referenced.
