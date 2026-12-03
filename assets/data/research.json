@@ -262,6 +262,221 @@
       "models": [],
       "offset": "—",
       "text": "Chance = 1/6 approx 16.7% across six categories; n = 120 analysable (recruited to 200); minimum detectable true recovery >= 27% at a=0.05 two-tailed, power ~0.80. A null may only be declared if recruitment target was met. Feasibility unresolved: no recruitment pathway, consent handling, or inter-rater reliability; no coded cross-cultural baseline currently available to us (a statement about our holdings, not the literature)."
+    },
+    {
+      "id": "aor-1",
+      "offset": "n/a — non-Seth locator",
+      "claim": "Interaction, not the object, is the unit the comparative sources actually describe",
+      "interpretation": "inferred",
+      "confidence": "moderate",
+      "status": "stage-2",
+      "phase": "AOR-1",
+      "models": [],
+      "text": "Two sources in the comparative pass describe relations rather than relata: Tao Te Ching ch. II and Bohm's holonomy. Both were read in full before claiming this; neither uses the word 'relation' as a technical term.",
+      "sources": [
+        "G089-005 / G089-006 comparative notes (Dec 2026)"
+      ],
+      "standing": "hypothesis — our reading of two texts, not a source statement",
+      "locator_type": "corpus-chunk",
+      "locator_scope": "non-Seth comparative material",
+      "collection": "mb_chunks",
+      "chunk_index": 45,
+      "chunk_sources": [
+        "tao_te_ching_legge"
+      ]
+    },
+    {
+      "id": "aor-2",
+      "offset": "n/a — non-Seth locator",
+      "claim": "Autonomy is real but bounded by context width (Bohm's holonomy)",
+      "interpretation": "explicit",
+      "confidence": "high",
+      "status": "stage-2",
+      "phase": "AOR-1",
+      "models": [],
+      "text": "'Any form of relative autonomy (and heteronomy) is ultimately limited by holonomy.' Autonomy is bounded, and the bound is a named quantity (context width) rather than a metaphysical priority claim.",
+      "sources": [
+        "G089-005 / G089-006 comparative notes (Dec 2026)"
+      ],
+      "standing": "source statement, quoted",
+      "locator_type": "corpus-chunk",
+      "locator_scope": "non-Seth comparative material",
+      "collection": "mb_chunks",
+      "chunk_index": 206,
+      "chunk_sources": [
+        "davidbohm_wholenessandtheimplicateorder"
+      ]
+    },
+    {
+      "id": "aor-3",
+      "offset": "n/a — non-Seth locator",
+      "claim": "Gurdjieff's octave is a generative relational rule whose constraint is directional",
+      "interpretation": "explicit",
+      "confidence": "moderate",
+      "status": "stage-2",
+      "phase": "AOR-1",
+      "models": [],
+      "text": "Any note may be 'do' of a lateral octave at the same time; an ascending octave needs a 'much stronger additional shock' between si and do than a descending one. Constraint by direction is a genuine disagreement with renormalisation-group symmetry, not an analogy.",
+      "sources": [
+        "G089-005 / G089-006 comparative notes (Dec 2026)"
+      ],
+      "standing": "source statement, quoted; asymmetric-cost detail at chunk 190",
+      "locator_type": "corpus-chunk",
+      "locator_scope": "non-Seth comparative material",
+      "collection": "mb_chunks",
+      "chunk_index": 201,
+      "chunk_sources": [
+        "in_search_of_the_miraculous_ocr"
+      ]
+    },
+    {
+      "id": "aor-4",
+      "offset": "n/a — non-Seth locator",
+      "claim": "Tao Te Ching ch. II is the corpus's strongest interaction-first text, and it claims determination, not constitution",
+      "interpretation": "explicit",
+      "confidence": "moderate",
+      "status": "stage-2",
+      "phase": "AOR-1",
+      "models": [],
+      "text": "'Existence and nonexistence give birth the one to (the idea of) the other... the musical notes and tones become harmonious through the relation of one with another.' Legge's inserted '(the idea of)' restricts the claim to how categories are formed, not to what objects are made of.",
+      "sources": [
+        "G089-005 / G089-006 comparative notes (Dec 2026)"
+      ],
+      "standing": "source statement, quoted; determination-vs-constitution is our reading",
+      "locator_type": "corpus-chunk",
+      "locator_scope": "non-Seth comparative material",
+      "collection": "mb_chunks",
+      "chunk_index": 45,
+      "chunk_sources": [
+        "tao_te_ching_legge"
+      ]
+    },
+    {
+      "id": "aor-5",
+      "offset": "n/a — non-Seth locator",
+      "claim": "Timaeus nests levels by copying against an eternal archetype; the Tao nests with no mechanism and no designer",
+      "interpretation": "inferred",
+      "confidence": "moderate",
+      "status": "conceptual-parallel",
+      "phase": "AOR-1",
+      "models": [],
+      "text": "Timaeus: the world is 'made by a cause... who had before him an eternal archetype'; the world-soul is 'framed on the analogy of the soul of man', its parts 'remains' diluted to the third degree. The Tao produces One, Two, Three with no stated rule. Same nesting question; opposite answers on whether nesting requires a designer.",
+      "sources": [
+        "G089-005 / G089-006 comparative notes (Dec 2026)"
+      ],
+      "standing": "conceptual parallel — two texts compared, not sourced to each other",
+      "locator_type": "corpus-chunk",
+      "locator_scope": "non-Seth comparative material",
+      "collection": "mb_chunks",
+      "chunk_index": 2396,
+      "chunk_sources": [
+        "plato_complete_works",
+        "tao_te_ching_legge"
+      ]
+    },
+    {
+      "id": "aor-6",
+      "offset": "n/a — non-Seth locator",
+      "claim": "Three mutually incompatible answers to what bounds a relation: conceptual (Taoist), ontological (Platonist), energetic (Gurdjieffian)",
+      "interpretation": "inferred",
+      "confidence": "moderate",
+      "status": "conceptual-parallel",
+      "phase": "AOR-1",
+      "models": [],
+      "text": "The Taoist answer is epistemic (opposites define each other, nothing further claimed). The Platonist answer is ontological (the pattern precedes the copy, fixed externally). The Gurdjieffian answer is energetic (the sequence stalls at named intervals unless shocked). No synthesis exists in the material read.",
+      "sources": [
+        "G089-005 / G089-006 comparative notes (Dec 2026)"
+      ],
+      "standing": "main result of the comparative pass — our synthesis of three readings",
+      "locator_type": "corpus-chunk",
+      "locator_scope": "non-Seth comparative material",
+      "collection": "mb_chunks",
+      "chunk_index": 94,
+      "chunk_sources": [
+        "tao_te_ching_legge",
+        "plato_complete_works",
+        "in_search_of_the_miraculous_ocr"
+      ]
+    },
+    {
+      "id": "aor-7",
+      "offset": "n/a — non-Seth locator",
+      "claim": "Established-science neighbours: effective field theory and renormalisation-group universality describe level interaction without any constitutive claim",
+      "interpretation": "inferred",
+      "confidence": "moderate",
+      "status": "est-science-neighbour",
+      "phase": "AOR-1",
+      "models": [],
+      "text": "EFT gives a systematic account of why low-energy descriptions are insensitive to high-energy detail, with a stated error budget. It supports 'levels interact' strongly and supports 'properties ARE their relations' not at all. Layered protocols and federalism are designed hierarchies: strong on the first two questions, silent on the third.",
+      "sources": [
+        "Established physics and engineering — not corpus material"
+      ],
+      "standing": "established science used as comparison; no corpus locator applies",
+      "locator_type": "corpus-chunk",
+      "locator_scope": "non-Seth comparative material",
+      "collection": null,
+      "chunk_index": null,
+      "chunk_sources": []
+    },
+    {
+      "id": "aor-8",
+      "offset": "n/a — non-Seth locator",
+      "claim": "Counterexample: hierarchy recurs in the corpus's FORM, not its CONTENT",
+      "interpretation": "negative",
+      "confidence": "high",
+      "status": "stage-2",
+      "phase": "AOR-1",
+      "models": [],
+      "text": "Six distinct referents are counted as one 'level': planes of being, monism, energy-exchange curves, temporal cycles, administrative/moral grade, and states to migrate between. Convergence across the reviewed sources spans 0.65-0.80 and never reaches 0.8. The shared shape is the organising habit, not a shared structure of reality.",
+      "sources": [
+        "G089-005 / G089-006 comparative notes (Dec 2026)"
+      ],
+      "standing": "negative finding — this is the counterexample that limits aor-1 and aor-6",
+      "locator_type": "corpus-chunk",
+      "locator_scope": "non-Seth comparative material",
+      "collection": "keystones",
+      "chunk_index": null,
+      "chunk_sources": []
+    },
+    {
+      "id": "aor-9",
+      "offset": "n/a — non-Seth locator",
+      "claim": "Source gap: the primary ancient texts this thread needs are not in the reviewed holdings",
+      "interpretation": "negative",
+      "confidence": "high",
+      "status": "source-gap",
+      "phase": "AOR-1",
+      "models": [],
+      "text": "Nagarjuna (Madhyamaka), early Buddhist dependent origination, the I Ching, the Heraclitus fragments and the Rig Veda text are absent. The Upanishads volume present is a 63-chunk front-matter-and-anthology sliver. The Egyptian material present is secondary commentary. 'Absent from these holdings' is the measured claim; 'absent from scholarship' is not claimed.",
+      "sources": [
+        "G089-005 / G089-006 comparative notes (Dec 2026)"
+      ],
+      "standing": "negative finding — absence measured against reviewed holdings only",
+      "locator_type": "corpus-chunk",
+      "locator_scope": "non-Seth comparative material",
+      "collection": "mb_chunks",
+      "chunk_index": null,
+      "chunk_sources": []
+    },
+    {
+      "id": "aor-10",
+      "offset": "n/a — non-Seth locator",
+      "claim": "Instrument limit: keyword density is not centrality",
+      "interpretation": "annotation",
+      "confidence": "high",
+      "status": "method-note",
+      "phase": "AOR-1",
+      "models": [],
+      "text": "A source can be dense in the search terms and contribute nothing to the question, and a sparse source can carry the decisive passage. Every density figure in these notes is a lower bound on discussion, not a measure of importance.",
+      "sources": [
+        "G089-005 / G089-006 comparative notes (Dec 2026)"
+      ],
+      "standing": "method note — our own instrument defect, recorded rather than hidden",
+      "locator_type": "corpus-chunk",
+      "locator_scope": "non-Seth comparative material",
+      "collection": null,
+      "chunk_index": null,
+      "chunk_sources": []
     }
   ],
   "corrections": [
@@ -362,6 +577,18 @@
       "id": "mb-x8",
       "what": "A Phase III report announced as written before it existed",
       "when": "2026-11-02 — claim asserted ahead of its artifact; logged as a correction of record"
+    },
+    {
+      "id": "aor-x1",
+      "when": "2026-12-03 — density figure restated; the corrected number replaces an over-claim of roughly 40x"
+    },
+    {
+      "id": "aor-x2",
+      "when": "2026-12-03 — traditional-etymology argument withdrawn before publication; it was not testable from the material available"
+    },
+    {
+      "id": "aor-x3",
+      "when": "2026-12-03 — 'absent' narrowed to 'absent from the reviewed holdings'; the original wording generalised past the evidence"
     }
   ],
   "timeline": [
@@ -384,6 +611,11 @@
       "phase": 4,
       "title": "Event vs experience",
       "finding": "D-adjacent: 728379 victim/robber — one attracts, the other is constitutively present but unexamined. The distinction is refused, not answered."
+    },
+    {
+      "phase": "AOR-1",
+      "title": "Interaction as the unit of organisation",
+      "finding": "Comparative pass, December 2026. Bounded autonomy has a nameable bound; the corpus's hierarchy is formal rather than substantive; three incompatible answers to what bounds a relation; the ancient primary sources are absent from these holdings. Hypothesis, not finding: no independent review yet."
     }
   ],
   "openQuestions": [
@@ -432,6 +664,16 @@
       "status": "unexamined-in-source",
       "evidence": [
         "c2"
+      ]
+    },
+    {
+      "id": "aor-q1",
+      "question": "What is the smallest coherent unit at which the relational account makes a prediction instead of a description?",
+      "status": "open",
+      "evidence": [
+        "aor-1",
+        "aor-2",
+        "aor-5"
       ]
     }
   ],
@@ -567,6 +809,54 @@
         "evidence": "895048 (react individually)",
         "status": "explicit",
         "unjoined": true
+      },
+      {
+        "id": "aor-relational",
+        "label": "Interaction as unit",
+        "layer": "comparative",
+        "desc": "Our reading of the comparative material: the relation, not the object, is described.",
+        "evidence": "aor-1",
+        "label_deletion": "fails without aor-1 — nothing else here supports it",
+        "sources": [
+          "tao_te_ching_legge",
+          "davidbohm_wholenessandtheimplicateorder"
+        ]
+      },
+      {
+        "id": "aor-bounded",
+        "label": "Bounded autonomy",
+        "layer": "comparative",
+        "desc": "Autonomy is real but limited by context width.",
+        "evidence": "aor-2",
+        "status": "explicit",
+        "label_deletion": "fails without aor-2 quoted limit",
+        "sources": [
+          "davidbohm_wholenessandtheimplicateorder"
+        ]
+      },
+      {
+        "id": "aor-bound-question",
+        "label": "What bounds the relation?",
+        "layer": "comparative",
+        "desc": "Three incompatible answers found; no synthesis.",
+        "evidence": "aor-6",
+        "status": "annotation",
+        "label_deletion": "survives only as a question — that is its status",
+        "sources": [
+          "tao_te_ching_legge",
+          "plato_complete_works",
+          "in_search_of_the_miraculous_ocr"
+        ]
+      },
+      {
+        "id": "aor-form-only",
+        "label": "Hierarchy in form",
+        "layer": "comparative",
+        "desc": "The recurrence is in the organising habit, not the content.",
+        "evidence": "aor-8",
+        "status": "negative",
+        "label_deletion": "fails without aor-8 counterexamples",
+        "sources": []
       }
     ],
     "connections": [
@@ -646,6 +936,27 @@
         "status": "annotation",
         "evidence": "the handoff is where the participant is \"not consciously aware how\" (483387)",
         "deletion_test": "annotation — removing it does not change the causal graph"
+      },
+      {
+        "from": "aor-bounded",
+        "to": "aor-relational",
+        "status": "solid",
+        "evidence": "aor-2 bounded · aor-1 relational",
+        "deletion_test": "fails without aor-2 — the bound is what makes the relational reading usable"
+      },
+      {
+        "from": "aor-bounded",
+        "to": "aor-bound-question",
+        "status": "inferred",
+        "evidence": "aor-6 three answers, none settled",
+        "deletion_test": "fails without aor-6 — the question is only live because the answers differ"
+      },
+      {
+        "from": "aor-form-only",
+        "to": "aor-relational",
+        "status": "inferred",
+        "evidence": "aor-8 counterexample against aor-1",
+        "deletion_test": "fails without aor-8 — this edge is the objection, not the support"
       }
     ],
     "unjoinedPair": {
@@ -706,6 +1017,45 @@
         "dependsOn": [
           "shared-event"
         ]
+      }
+    ]
+  },
+  "architectureOfReality": {
+    "version": "r1",
+    "added": "2026-12-03",
+    "tracking_issue": "https://github.com/meistro57/seth-atlas/issues/1",
+    "status": "first published pass — internal, no independent review yet",
+    "question": "Reality as a hierarchy of interacting systems, where the properties of each level emerge through its relationship with the others.",
+    "falsifiable_form": "Name the context width at which decomposition into levels stops predicting observed behaviour.",
+    "locator_policy": "Entries whose id begins 'aor-' are non-Seth comparative material. They carry collection and chunk_index, never a Seth character offset, and never a fabricated one. Their offsets read 'n/a — non-Seth locator'.",
+    "labels": {
+      "explicit": "stated by the source",
+      "inferred": "our reading or inference",
+      "negative": "measured absence, limited to what was reviewed",
+      "annotation": "method note about our own instruments"
+    },
+    "coverage": {
+      "method": "read-only lexical scanning of a stored text corpus; no ingestion, no downloads",
+      "labelled": "partial — deliberately limited",
+      "note": "Named sources were checked one at a time against what the holdings actually contain, and the most famous ones were found missing. The negative result is part of the finding.",
+      "disk_constraint": "Host was at 94% disk and full swap for this pass; docs-only work only."
+    },
+    "review_status": "self-reviewed against stored passages before publication. NOT independently audited. Absence of a withdrawn claim is not a verification of the replacement.",
+    "phase_artifacts": [
+      {
+        "id": "G089-004",
+        "title": "Architecture of Reality — survey",
+        "date": "2026-12-03"
+      },
+      {
+        "id": "G089-005",
+        "title": "The interaction as the unit of organisation",
+        "date": "2026-12-03"
+      },
+      {
+        "id": "G089-006",
+        "title": "Ancient antecedents of interaction-first and nested systems",
+        "date": "2026-12-03"
       }
     ]
   }

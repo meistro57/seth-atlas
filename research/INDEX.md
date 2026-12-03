@@ -17,6 +17,7 @@ Permanent identifiers never change; versions beneath them are added, never edite
 | MB-VI | r2 | 8523 B, sha256 ac8268aebb37525260a584b292ffe7b8831b1805809f74ed3ad2bfea0337c251 | **PASS-WITH-AMENDMENTS** (Ohm) | 2026-11-03 | MB-VI/r3 (pending) |
 | MB-XREF | r1 | `67e5bfa994feb6e14a7d86b2c1be285d7cd9e77b466f66d4e20506045c0f7b54` | reviewed (bounded) | 2026-11-02 | — |
 | MB-ATLAS | r1 | `b64d252da583ac2aca4fe8a0b0e5b373ef924f807f11457185a4038a8a90c67b` | PASS | 2026-11-02 | — |
+| AOR-1 | r1 | hash of the published note, recorded at commit | internal — self-reviewed, **no independent audit** | 2026-12-03 | — |
 
 ## MB-V §5 — unapplied amendments (visible, do not read r1 as current)
 
@@ -38,6 +39,17 @@ Ohm audited r2 at hash ac8268ae and returned PASS-WITH-AMENDMENTS. Three amendme
 - **A3 (Urantia 112:3.7 addendum)** — reserved; Hope's final correction has not yet been delivered. Verdict on anything touching Thought Adjusters is held until it lands.
 
 These land as MB-VI/r3 with a new hash. r2 stays visible, marked superseded.
+
+## AOR-1 — Architecture of Reality comparative thread (published 2026-12-03)
+
+A separate research thread, not a Seth version. Note: [`aor-01-architecture-of-reality.md`](aor-01-architecture-of-reality.md). Locator conventions: [`SOURCE-LOCATORS.md`](SOURCE-LOCATORS.md). Tracking: https://github.com/meistro57/seth-atlas/issues/1
+
+- **Verdict:** `internal`. Self-reviewed against stored passages; **not independently audited.**
+- **Locator difference:** AOR entries carry a collection + chunk index, **never** a Seth character offset.
+- **Main result:** three incompatible answers to what bounds a relation — conceptual, ontological, energetic. None settled.
+- **Counterexample carried against itself:** hierarchy recurs in form, not content.
+- **Negative result:** the primary ancient texts this thread needs are absent from the holdings reviewed. These are acquisition candidates, not ingested material.
+- **Coverage:** partial by design, and labelled as such in the note.
 
 ## Verdict legend
 
