@@ -23,6 +23,7 @@
     ["dashboard-section", "02", "Status overview"],
     ["engine", "03", "Reality engine"],
     ["aor-archive", "04", "Comparative entries"],
+    ["mbp-archive", "04b", "Meta-Bridge Patterns"],
     ["timeline-section", "05", "Timeline"],
     ["models", "06", "Models"],
     ["gallery-section", "07", "Diagrams"],
@@ -62,6 +63,7 @@
   function renderStats(D){
     var claims = (D.claims || []).length;
     var aor = (D.claims || []).filter(function(c){ return String(c.id).indexOf("aor-") === 0; }).length;
+    var mbp = (D.claims || []).filter(function(c){ return String(c.id).indexOf("mbp-") === 0; }).length;
     var corr = (D.corrections || []).length;
     // Seth-thread questions only; the comparative thread question is counted in "st-aor".
     var sethOpen = (D.openQuestions || []).filter(function(q){
@@ -72,6 +74,7 @@
 
     set("st-claims", claims);
     set("st-aor", aor);
+    set("st-mbp", mbp);
     set("st-corr", corr);
     set("st-open", sethOpen);
     set("st-phases", phases);
