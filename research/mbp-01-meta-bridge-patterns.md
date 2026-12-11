@@ -99,7 +99,16 @@ Carried as `mbp-5`.
 
 ## Corrections of record
 
-- None yet. A prior pass, documented only in the handoff ledger, initially grouped the
+- **C1 (2026-12-10): Meno passage is present, not absent.** A prior version of this note
+  (commit `bcbcc0a`) claimed the Meno's slave-boy passage was "absent by measurement" from
+  the Plato holdings. That was false. The passage is present at `plato_complete_works`,
+  `mb_chunks` point id `8962288153767044892`, index 575 (byte-exact re-read), chunks 574–581.
+  The error's mechanism: the prior pass scanned for a Meno chapter label and got zero hits
+  because those chunks are mislabelled `chapter = LESSER HIPPIAS` (a corpus-ingestion
+  metadata defect), and concluded "absent" from a null that was really a wrong-axis query on
+  the wrong field. Three independent readers (Kepler, Ohm, and a Lewis re-read) confirmed the
+  passage is real and verbatim. The coverage note above now states this correctly.
+- A prior pass, documented only in the handoff ledger, initially grouped the
   ideo-motor case under "recognition-after-action"; P1 corrects that against the text and
   records the distinction here so it does not recur silently.
 
@@ -108,9 +117,13 @@ Carried as `mbp-5`.
 - **Method:** read-only lexical scanning of stored corpus chunks; no ingestion, no
   downloads, no paid calls, no writes to the vector stores.
 - **Coverage is partial, deliberately.** Only the sources actually retrieved during the
-  Meta-Bridge passes are cited. Famous texts not present in the holdings (for example the
-  Meno's slave-boy passage, which this edition of Plato does not carry as a distinct
-  chunk) are absent by measurement, not by omission of effort, and are noted as such.
+  Meta-Bridge passes are cited. The holdings are large but their metadata is not always a
+  reliable index: the Meno's slave-boy passage *is* present in this edition of Plato
+  (`plato_complete_works`, chunks 574–581 in `mb_chunks`), but those chunks carry the
+  wrong chapter label (`chapter = LESSER HIPPIAS`), so an earlier pass that scanned for a
+  Meno chapter hit zero and reported the passage as absent. That "absent" report was an
+  error of measurement, not a fact about the text; it is corrected in the correction log
+  below and the source passage is real.
 - Two sources are English translations (Blofeld's Taoism; the Cusanus material in the
   Chinese-culture volume). **A translation is not the text**; that limit rides with P2 and P3.
 
