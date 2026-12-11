@@ -477,6 +477,119 @@
       "collection": null,
       "chunk_index": null,
       "chunk_sources": []
+    },
+    {
+      "id": "mbp-1",
+      "offset": "n/a — non-Seth locator",
+      "claim": "Recognition is validated after action, not substituted for it",
+      "interpretation": "inferred",
+      "confidence": "moderate",
+      "status": "stage-2",
+      "phase": "MBP-1",
+      "models": [],
+      "text": "Across James's account the support for a recognised structure is the feedback loop: rehearsal produces an act, the act's afferent return gates the next rehearsal, and the structure is re-recognised only after that loop consolidates it. A separate James passage distinguishes the ideo-motor case (a conception that already tends to execute) from recognition that follows action; they are not the same, and P1 corrects a prior pass that collapsed them.",
+      "sources": [
+        "Meta-Bridge recognition-vs-action pass (Dec 2026); feedback loop chunk 733 and ideo-motor chunk 661"
+      ],
+      "standing": "source statement, with our reading attached",
+      "locator_type": "corpus-chunk",
+      "locator_scope": "non-Seth comparative material",
+      "collection": "mb_chunks",
+      "chunk_index": 733,
+      "chunk_sources": [
+        "the_principles_of_psychology_vol_2"
+      ]
+    },
+    {
+      "id": "mbp-2",
+      "offset": "n/a — non-Seth locator",
+      "claim": "Knowing is not understanding",
+      "interpretation": "inferred",
+      "confidence": "moderate",
+      "status": "stage-2",
+      "phase": "MBP-1",
+      "models": [],
+      "text": "Confucius marks a lifetime scale at which doubt ends ('at forty, I had no doubts'), a consolidation reached only after repeated action. The Taoist wood-carver is the embodied twin: the form is seen in each new block by a hand that no longer deliberates. Two traditions name the same gap; the parallel is ours, and they do not cite each other.",
+      "sources": [
+        "Meta-Bridge knowing-vs-understanding pass (Dec 2026)"
+      ],
+      "standing": "conceptual parallel — two texts compared, not sourced to each other",
+      "locator_type": "corpus-chunk",
+      "locator_scope": "non-Seth comparative material",
+      "collection": "mb_chunks",
+      "chunk_index": 248,
+      "chunk_sources": [
+        "spiritual_foundations_and_chinese_culture",
+        "taoism_the_quest_for_immortality"
+      ]
+    },
+    {
+      "id": "mbp-3",
+      "offset": "n/a — non-Seth locator",
+      "claim": "Analogy has a boundary, and the boundary is the finding",
+      "interpretation": "explicit",
+      "confidence": "moderate",
+      "status": "stage-2",
+      "phase": "MBP-1",
+      "models": [],
+      "text": "Cusanus (as reported in the Chinese-culture volume, parallel with Seng-Chao) states the rule and its failure in one breath: we understand the unknown by comparing it with the known, but 'the method only works when the compared objects are relatively similar'; the infinite is 'beyond every comparison.' James states the same boundary mechanistically: relation-transfer occurs within homogeneous series, and not every series permits it. The failure of an analogy is itself information about where a structure's domain ends.",
+      "sources": [
+        "Meta-Bridge analogy-boundary pass (Dec 2026); Cusanus chunk 191 and James chunk 836"
+      ],
+      "standing": "source statement, quoted; the synthesis of the two limits is our reading",
+      "locator_type": "corpus-chunk",
+      "locator_scope": "non-Seth comparative material",
+      "collection": "mb_chunks",
+      "chunk_index": 191,
+      "chunk_sources": [
+        "spiritual_foundations_and_chinese_culture",
+        "the_principles_of_psychology_vol_2"
+      ]
+    },
+    {
+      "id": "mbp-4",
+      "offset": "n/a — non-Seth locator",
+      "claim": "A claim of reference is not a claim of constitution",
+      "interpretation": "inferred",
+      "confidence": "moderate",
+      "status": "stage-2",
+      "phase": "MBP-1",
+      "models": [],
+      "text": "The medieval justice→geometry dialogue re-recognises an ethical principle in a shape (triangle vs square) and climbs toward the figure of greatest equality: transfer demonstrated, not asserted. The discipline it implies matches this thread's own locator rule — you may claim a structure 'reappeared' in a new domain only after you show it there. Where that cannot be shown, the claim is a flattering analogy, not a transfer.",
+      "sources": [
+        "Meta-Bridge transfer-of-understanding pass (Dec 2026); Augustine dialogue chunk 79"
+      ],
+      "standing": "conceptual parallel, negative framing — a boundary drawn by the sources, adopted here as method",
+      "locator_type": "corpus-chunk",
+      "locator_scope": "non-Seth comparative material",
+      "collection": "mb_chunks",
+      "chunk_index": 79,
+      "chunk_sources": [
+        "john_wippel_allan_b_wolter_medieval_philosophy_from_st_augustine_to_nicholas_of_cusa",
+        "the_principles_of_psychology_vol_2"
+      ]
+    },
+    {
+      "id": "mbp-5",
+      "offset": "n/a — non-Seth locator",
+      "claim": "Blind spots: confusing the part for the whole",
+      "interpretation": "explicit",
+      "confidence": "moderate",
+      "status": "stage-2",
+      "phase": "MBP-1",
+      "models": [],
+      "text": "James's account of confusion as 'mistaking the wrong part of the phenomenon for the whole' versus reasoning as 'substitution of the right part for the whole.' This is the failure mode the other themes orbit: a later level of claim presented as the first. It generalises the caution the AOR thread already carries.",
+      "sources": [
+        "Meta-Bridge perspective/blind-spot material (Dec 2026); James chunk 484"
+      ],
+      "standing": "source statement, quoted",
+      "locator_type": "corpus-chunk",
+      "locator_scope": "non-Seth comparative material",
+      "collection": "mb_chunks",
+      "chunk_index": 484,
+      "chunk_sources": [
+        "the_principles_of_psychology_vol_2"
+      ]
     }
   ],
   "corrections": [
@@ -1058,5 +1171,39 @@
         "date": "2026-12-03"
       }
     ]
+  },
+  "metaBridgePatterns": {
+    "version": "r1",
+    "added": "2026-12-10",
+    "tracking_issue": "https://github.com/meistro57/seth-atlas/issues/1",
+    "status": "first published pass — internal, no independent review yet",
+    "question": "Recurring descriptions of recognition, knowing, analogy, and perspective across independent traditions — a traceable pattern map, not a mechanism.",
+    "falsifiable_form": "Name the smallest observable difference between 'knowing' and 'understanding' that more than one cited source would agree on.",
+    "locator_policy": "Entries whose id begins 'mbp-' are non-Seth Meta-Bridge patterns. They carry collection and chunk_index, never a Seth character offset, and never a fabricated one. Their offsets read 'n/a — non-Seth locator'.",
+    "labels": {
+      "explicit": "stated by the source",
+      "inferred": "our reading or inference",
+      "negative": "measured absence, limited to what was reviewed",
+      "annotation": "method note about our own instruments"
+    },
+    "coverage": {
+      "method": "read-only lexical scanning of a stored text corpus; no ingestion, no downloads",
+      "labelled": "partial — deliberately limited",
+      "note": "Only sources actually retrieved during the Meta-Bridge passes are cited. Texts absent from the holdings (e.g. the Meno slave-boy passage, not carried as a distinct chunk in this Plato edition) are absent by measurement, not by omission of effort."
+    },
+    "review_status": "self-reviewed against stored passages before publication. NOT independently audited.",
+    "phase_artifacts": [
+      {
+        "id": "MBP-1",
+        "title": "Meta-Bridge Patterns — recognition, knowing, analogy, perspective",
+        "date": "2026-12-10"
+      }
+    ],
+    "source_attribution": {
+      "the_principles_of_psychology_vol_2": "William James, The Principles of Psychology, Volume 2",
+      "spiritual_foundations_and_chinese_culture": "Anthony J. Carroll & Katia Lenehan, Spiritual Foundations and Chinese Culture (2016)",
+      "taoism_the_quest_for_immortality": "John Blofeld, Taoism: The Quest for Immortality (1979) — read in translation",
+      "john_wippel_allan_b_wolter_medieval_philosophy_from_st_augustine_to_nicholas_of_cusa": "John F. Wippel & Allan B. Wolter, Medieval Philosophy: From St. Augustine to Nicholas of Cusa (1969)"
+    }
   }
 }
