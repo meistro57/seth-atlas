@@ -809,7 +809,8 @@
       "Would the event occur without the second party's involvement?"
     ],
     "safeguard": "In one passage, Seth describes a person as having attracted an event and drawn it from probability into actuality (728379). He does not describe the robber's beliefs or selections. This passage is a metaphysical claim within Seth's framework; it is not evidence that victims of crime cause or deserve them, and it does not describe any real person.",
-    "unexaminedLabel": "The robber's selection process is UNEXAMINED — the passage does not describe it. This is distinct from saying the robber has no independent selecting role; the text neither assigns nor excludes such a role — it is silent."
+    "unexaminedLabel": "The robber's selection process is UNEXAMINED — the passage does not describe it. This is distinct from saying the robber has no independent selecting role; the text neither assigns nor excludes such a role — it is silent.",
+    "scopeNote": "SCOPE — read before citing this object as a finding about shared reality. This object covers one passage (NOPR 728379) and the question it asks is left open here: whether a second participant selects or reconciles their version of the event. That is not the same question as the separate, verified shared-reality negative, which asks whether the corpus ever describes two people holding incompatible beliefs about one shared event. The two are different artifacts with different subjects, and this object answers only its own. The shared-reality negative is recorded outside this file as Qdrant point 6e7e3b92 (hive_memory_kepler, source_ref kepler/corpus-sweep/2026-12-10); that point is the record, and its status is whatever it says it is when read. Nothing in this object contradicts or resolves it."
   },
   "realityEngine": {
     "nodes": [
